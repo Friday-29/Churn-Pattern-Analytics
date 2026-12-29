@@ -1,0 +1,15 @@
+[theme]
+base = "dark"
+primaryColor = "#2DD4BF"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#151F32"
+textColor = "#E2E8F0"
+borderColor = "#24324D"
+baseRadius = "large"
+chartCategoricalColors = ["#38BDF8", "#FB7185", "#2DD4BF", "#FBBF24", "#A78BFA"]
+
+[theme.sidebar]
+backgroundColor = "#0E1729"
+
+[browser]
+gatherUsageStats = false

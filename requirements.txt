@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+plotly
+cryptography
+scikit-learn

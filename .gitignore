@@ -1,0 +1,15 @@
+# data
+data/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+
+# secrets and local files
+.streamlit/secrets.toml
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
